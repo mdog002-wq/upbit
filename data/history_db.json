@@ -1,18 +1,6 @@
 {
     "KRW-POKT": [
         {
-            "timestamp": 1798162594.6443796,
-            "score": 42.97,
-            "rank": 125,
-            "price": 5.94
-        },
-        {
-            "timestamp": 1798188227.4276674,
-            "score": 51.05,
-            "rank": 51,
-            "price": 5.92
-        },
-        {
             "timestamp": 1798215613.101937,
             "score": 45.43,
             "rank": 60,
@@ -23,6 +11,12 @@
             "score": 50.92,
             "rank": 22,
             "price": 5.9
+        },
+        {
+            "timestamp": 1798297642.3643496,
+            "score": 36.83,
+            "rank": 164,
+            "price": 5.92
         }
     ],
     "KRW-SIGN": [
@@ -43,40 +37,34 @@
             "score": 55.56,
             "rank": 10,
             "price": 11.3
+        },
+        {
+            "timestamp": 1798297642.3641133,
+            "score": 45.82,
+            "rank": 81,
+            "price": 11.2
         }
     ],
     "KRW-AI": [
-        {
-            "timestamp": 1798188227.427839,
-            "score": 42.36,
-            "rank": 114,
-            "price": 15.7
-        },
         {
             "timestamp": 1798273157.4615273,
             "score": 45.88,
             "rank": 50,
             "price": 16.7
+        },
+        {
+            "timestamp": 1798297642.3642435,
+            "score": 40.69,
+            "rank": 127,
+            "price": 16.1
         }
     ],
     "KRW-ETC": [
         {
-            "timestamp": 1798127585.0061505,
-            "score": 51.48,
-            "rank": 67,
-            "price": 6880.0
-        },
-        {
-            "timestamp": 1798162594.644172,
-            "score": 49.96,
-            "rank": 47,
-            "price": 6725.0
-        },
-        {
-            "timestamp": 1798188227.4275706,
-            "score": 55.47,
-            "rank": 19,
-            "price": 6770.0
+            "timestamp": 1798297642.3638563,
+            "score": 60.73,
+            "rank": 2,
+            "price": 6640.0
         }
     ],
     "KRW-UP2": [
@@ -107,12 +95,6 @@
     ],
     "KRW-W": [
         {
-            "timestamp": 1798188227.4278579,
-            "score": 41.35,
-            "rank": 120,
-            "price": 8.66
-        },
-        {
             "timestamp": 1798215613.101953,
             "score": 45.15,
             "rank": 66,
@@ -129,6 +111,12 @@
             "score": 40.92,
             "rank": 116,
             "price": 8.79
+        },
+        {
+            "timestamp": 1798297642.3642085,
+            "score": 42.44,
+            "rank": 115,
+            "price": 8.6
         }
     ],
     "KRW-GAS": [
@@ -173,31 +161,19 @@
     ],
     "KRW-CC": [
         {
-            "timestamp": 1798146454.4061778,
-            "score": 51.89,
-            "rank": 33,
-            "price": 107.0
-        },
-        {
-            "timestamp": 1798162594.6440506,
-            "score": 59.06,
-            "rank": 11,
-            "price": 108.0
-        },
-        {
             "timestamp": 1798215613.101756,
             "score": 61.29,
             "rank": 1,
             "price": 111.0
+        },
+        {
+            "timestamp": 1798297642.3639317,
+            "score": 53.74,
+            "rank": 23,
+            "price": 116.0
         }
     ],
     "KRW-ALGO": [
-        {
-            "timestamp": 1798188227.4279387,
-            "score": 33.62,
-            "rank": 149,
-            "price": 147.0
-        },
         {
             "timestamp": 1798215613.10213,
             "score": 35.23,
@@ -221,6 +197,12 @@
             "score": 44.56,
             "rank": 64,
             "price": 143.0
+        },
+        {
+            "timestamp": 1798297642.363912,
+            "score": 54.82,
+            "rank": 17,
+            "price": 146.0
         }
     ],
     "KRW-WLFI": [
@@ -245,12 +227,6 @@
     ],
     "KRW-G": [
         {
-            "timestamp": 1798188227.4277492,
-            "score": 47.17,
-            "rank": 78,
-            "price": 3.45
-        },
-        {
             "timestamp": 1798215613.1019866,
             "score": 43.62,
             "rank": 82,
@@ -267,6 +243,12 @@
             "score": 41.18,
             "rank": 113,
             "price": 3.4
+        },
+        {
+            "timestamp": 1798297642.3643117,
+            "score": 37.75,
+            "rank": 152,
+            "price": 3.43
         }
     ],
     "KRW-LINEA": [
@@ -285,25 +267,19 @@
     ],
     "KRW-ONT": [
         {
-            "timestamp": 1798188227.4275618,
-            "score": 56.77,
-            "rank": 16,
-            "price": 42.7
-        },
-        {
             "timestamp": 1798273157.4614275,
             "score": 57.94,
             "rank": 3,
             "price": 42.5
+        },
+        {
+            "timestamp": 1798297642.364084,
+            "score": 47.09,
+            "rank": 70,
+            "price": 41.7
         }
     ],
     "KRW-JST": [
-        {
-            "timestamp": 1798162594.644269,
-            "score": 47.86,
-            "rank": 77,
-            "price": 228.0
-        },
         {
             "timestamp": 1798215613.1017683,
             "score": 54.08,
@@ -315,6 +291,12 @@
             "score": 47.48,
             "rank": 47,
             "price": 231.0
+        },
+        {
+            "timestamp": 1798297642.3640406,
+            "score": 48.19,
+            "rank": 56,
+            "price": 229.0
         }
     ],
     "KRW-WET": [
@@ -351,12 +333,6 @@
     ],
     "KRW-BIGTIME": [
         {
-            "timestamp": 1798188227.4278002,
-            "score": 44.9,
-            "rank": 99,
-            "price": 5.43
-        },
-        {
             "timestamp": 1798215613.1021118,
             "score": 37.03,
             "rank": 148,
@@ -379,6 +355,12 @@
             "score": 43.07,
             "rank": 75,
             "price": 5.46
+        },
+        {
+            "timestamp": 1798297642.36412,
+            "score": 45.81,
+            "rank": 83,
+            "price": 5.5
         }
     ],
     "KRW-MET2": [
@@ -399,21 +381,15 @@
             "score": 40.08,
             "rank": 113,
             "price": 217.0
+        },
+        {
+            "timestamp": 1798297642.3640382,
+            "score": 48.32,
+            "rank": 55,
+            "price": 219.0
         }
     ],
     "KRW-SAND": [
-        {
-            "timestamp": 1798162594.644153,
-            "score": 50.65,
-            "rank": 41,
-            "price": 38.8
-        },
-        {
-            "timestamp": 1798188227.4275913,
-            "score": 54.52,
-            "rank": 26,
-            "price": 39.7
-        },
         {
             "timestamp": 1798234102.6492965,
             "score": 41.73,
@@ -425,15 +401,15 @@
             "score": 47.44,
             "rank": 54,
             "price": 39.6
+        },
+        {
+            "timestamp": 1798297642.3639765,
+            "score": 50.49,
+            "rank": 35,
+            "price": 38.9
         }
     ],
     "KRW-ARK": [
-        {
-            "timestamp": 1798188227.4277523,
-            "score": 47.05,
-            "rank": 79,
-            "price": 178.0
-        },
         {
             "timestamp": 1798234102.6491864,
             "score": 46.09,
@@ -451,29 +427,29 @@
             "score": 42.67,
             "rank": 78,
             "price": 172.0
+        },
+        {
+            "timestamp": 1798297642.3643534,
+            "score": 36.77,
+            "rank": 165,
+            "price": 169.0
         }
     ],
     "KRW-ME": [
-        {
-            "timestamp": 1798146454.4062877,
-            "score": 45.1,
-            "rank": 76,
-            "price": 38.7
-        },
         {
             "timestamp": 1798215613.10212,
             "score": 35.88,
             "rank": 153,
             "price": 38.9
+        },
+        {
+            "timestamp": 1798297642.3643436,
+            "score": 36.95,
+            "rank": 162,
+            "price": 43.3
         }
     ],
     "KRW-BARD": [
-        {
-            "timestamp": 1798188227.427611,
-            "score": 53.87,
-            "rank": 32,
-            "price": 113.0
-        },
         {
             "timestamp": 1798215613.101823,
             "score": 49.82,
@@ -491,6 +467,12 @@
             "score": 38.46,
             "rank": 129,
             "price": 112.0
+        },
+        {
+            "timestamp": 1798297642.364325,
+            "score": 37.42,
+            "rank": 156,
+            "price": 111.0
         }
     ],
     "KRW-TOKAMAK": [
@@ -547,12 +529,6 @@
     ],
     "KRW-WLD": [
         {
-            "timestamp": 1798188227.4275732,
-            "score": 55.37,
-            "rank": 20,
-            "price": 354.0
-        },
-        {
             "timestamp": 1798215613.1018028,
             "score": 50.77,
             "rank": 17,
@@ -563,6 +539,12 @@
             "score": 50.06,
             "rank": 22,
             "price": 352.0
+        },
+        {
+            "timestamp": 1798297642.3640664,
+            "score": 47.47,
+            "rank": 64,
+            "price": 347.0
         }
     ],
     "KRW-CBK": [
@@ -627,12 +609,6 @@
     ],
     "KRW-BTT": [
         {
-            "timestamp": 1798188227.427895,
-            "score": 37.83,
-            "rank": 134,
-            "price": 0.000531
-        },
-        {
             "timestamp": 1798215613.1021276,
             "score": 35.4,
             "rank": 157,
@@ -649,35 +625,23 @@
             "score": 40.51,
             "rank": 109,
             "price": 0.000537
+        },
+        {
+            "timestamp": 1798297642.364379,
+            "score": 35.6,
+            "rank": 175,
+            "price": 0.000535
         }
     ],
     "KRW-KERNEL": [
         {
-            "timestamp": 1798127585.0061886,
-            "score": 50.25,
-            "rank": 80,
-            "price": 63.9
-        },
-        {
-            "timestamp": 1798146454.406152,
-            "score": 54.69,
-            "rank": 20,
-            "price": 63.1
-        },
-        {
-            "timestamp": 1798188227.4276457,
-            "score": 52.17,
-            "rank": 44,
-            "price": 64.4
+            "timestamp": 1798297642.364032,
+            "score": 48.47,
+            "rank": 53,
+            "price": 62.5
         }
     ],
     "KRW-OPG": [
-        {
-            "timestamp": 1798162594.6442783,
-            "score": 47.53,
-            "rank": 80,
-            "price": 204.0
-        },
         {
             "timestamp": 1798215613.1017768,
             "score": 52.56,
@@ -689,6 +653,12 @@
             "score": 50.55,
             "rank": 23,
             "price": 213.0
+        },
+        {
+            "timestamp": 1798297642.3640187,
+            "score": 48.71,
+            "rank": 49,
+            "price": 210.0
         }
     ],
     "KRW-ETH": [
@@ -739,18 +709,6 @@
     ],
     "KRW-KNC": [
         {
-            "timestamp": 1798162594.6443348,
-            "score": 44.98,
-            "rank": 103,
-            "price": 112.0
-        },
-        {
-            "timestamp": 1798188227.4276617,
-            "score": 51.99,
-            "rank": 49,
-            "price": 113.0
-        },
-        {
             "timestamp": 1798215613.1018322,
             "score": 48.93,
             "rank": 30,
@@ -761,6 +719,12 @@
             "score": 48.46,
             "rank": 35,
             "price": 111.0
+        },
+        {
+            "timestamp": 1798297642.36405,
+            "score": 47.87,
+            "rank": 59,
+            "price": 112.0
         }
     ],
     "KRW-SUPER": [
@@ -879,12 +843,6 @@
     ],
     "KRW-GEOD": [
         {
-            "timestamp": 1798188227.4278655,
-            "score": 41.07,
-            "rank": 123,
-            "price": 255.0
-        },
-        {
             "timestamp": 1798215613.102037,
             "score": 41.38,
             "rank": 108,
@@ -907,46 +865,40 @@
             "score": 41.48,
             "rank": 97,
             "price": 255.0
+        },
+        {
+            "timestamp": 1798297642.3642159,
+            "score": 41.87,
+            "rank": 117,
+            "price": 254.0
         }
     ],
     "KRW-SKY": [
-        {
-            "timestamp": 1798146454.4063413,
-            "score": 41.36,
-            "rank": 110,
-            "price": 57.5
-        },
-        {
-            "timestamp": 1798162594.6443384,
-            "score": 44.85,
-            "rank": 105,
-            "price": 58.7
-        },
-        {
-            "timestamp": 1798188227.4278364,
-            "score": 42.36,
-            "rank": 113,
-            "price": 59.7
-        },
         {
             "timestamp": 1798215613.1019723,
             "score": 44.37,
             "rank": 75,
             "price": 58.9
+        },
+        {
+            "timestamp": 1798297642.3639672,
+            "score": 50.94,
+            "rank": 32,
+            "price": 59.3
         }
     ],
     "KRW-VIRTUAL": [
-        {
-            "timestamp": 1798188227.4275522,
-            "score": 57.31,
-            "rank": 13,
-            "price": 443.0
-        },
         {
             "timestamp": 1798215613.101806,
             "score": 50.51,
             "rank": 18,
             "price": 434.0
+        },
+        {
+            "timestamp": 1798297642.3639386,
+            "score": 53.12,
+            "rank": 24,
+            "price": 437.0
         }
     ],
     "KRW-MEW": [
@@ -981,15 +933,15 @@
             "score": 30.09,
             "rank": 163,
             "price": 111.0
+        },
+        {
+            "timestamp": 1798297642.364161,
+            "score": 44.03,
+            "rank": 98,
+            "price": 112.0
         }
     ],
     "KRW-XAUT": [
-        {
-            "timestamp": 1798188227.4277437,
-            "score": 47.53,
-            "rank": 76,
-            "price": 4886000.0
-        },
         {
             "timestamp": 1798215613.1017842,
             "score": 52.18,
@@ -1007,15 +959,15 @@
             "score": 60.17,
             "rank": 2,
             "price": 4904000.0
+        },
+        {
+            "timestamp": 1798297642.363861,
+            "score": 60.67,
+            "rank": 3,
+            "price": 4902000.0
         }
     ],
     "KRW-APT": [
-        {
-            "timestamp": 1798188227.4277122,
-            "score": 48.36,
-            "rank": 66,
-            "price": 483.0
-        },
         {
             "timestamp": 1798248904.0166526,
             "score": 42.86,
@@ -1027,15 +979,15 @@
             "score": 40.08,
             "rank": 112,
             "price": 468.0
+        },
+        {
+            "timestamp": 1798297642.3643048,
+            "score": 38.09,
+            "rank": 149,
+            "price": 465.0
         }
     ],
     "KRW-CHZ": [
-        {
-            "timestamp": 1798188227.427882,
-            "score": 38.64,
-            "rank": 130,
-            "price": 9.05
-        },
         {
             "timestamp": 1798234102.649386,
             "score": 36.76,
@@ -1053,6 +1005,12 @@
             "score": 38.6,
             "rank": 127,
             "price": 8.95
+        },
+        {
+            "timestamp": 1798297642.364075,
+            "score": 47.24,
+            "rank": 67,
+            "price": 8.94
         }
     ],
     "KRW-USD1": [
@@ -1075,15 +1033,15 @@
             "score": 41.19,
             "rank": 104,
             "price": 973.0
+        },
+        {
+            "timestamp": 1798297642.3639867,
+            "score": 50.07,
+            "rank": 38,
+            "price": 972.0
         }
     ],
     "KRW-WIF": [
-        {
-            "timestamp": 1798188227.4279535,
-            "score": 30.18,
-            "rank": 154,
-            "price": 159.0
-        },
         {
             "timestamp": 1798215613.1021657,
             "score": 25.15,
@@ -1107,6 +1065,12 @@
             "score": 21.77,
             "rank": 172,
             "price": 153.0
+        },
+        {
+            "timestamp": 1798297642.3644469,
+            "score": 20.62,
+            "rank": 201,
+            "price": 152.0
         }
     ],
     "KRW-B3": [
@@ -1127,6 +1091,12 @@
             "score": 41.09,
             "rank": 101,
             "price": 0.482
+        },
+        {
+            "timestamp": 1798297642.364136,
+            "score": 44.52,
+            "rank": 89,
+            "price": 0.479
         }
     ],
     "KRW-LINK": [
@@ -1135,35 +1105,29 @@
             "score": 32.67,
             "rank": 162,
             "price": 10760.0
+        },
+        {
+            "timestamp": 1798297642.364377,
+            "score": 35.74,
+            "rank": 174,
+            "price": 10590.0
         }
     ],
     "KRW-FCT2": [
-        {
-            "timestamp": 1798162594.6440735,
-            "score": 54.54,
-            "rank": 19,
-            "price": 6.83
-        },
         {
             "timestamp": 1798234102.6490393,
             "score": 54.37,
             "rank": 10,
             "price": 6.81
+        },
+        {
+            "timestamp": 1798297642.3639288,
+            "score": 53.88,
+            "rank": 22,
+            "price": 6.79
         }
     ],
     "KRW-MLK": [
-        {
-            "timestamp": 1798162594.644159,
-            "score": 50.43,
-            "rank": 43,
-            "price": 37.0
-        },
-        {
-            "timestamp": 1798188227.4278886,
-            "score": 38.06,
-            "rank": 132,
-            "price": 37.2
-        },
         {
             "timestamp": 1798215613.1020017,
             "score": 42.96,
@@ -1175,6 +1139,12 @@
             "score": 50.95,
             "rank": 28,
             "price": 37.5
+        },
+        {
+            "timestamp": 1798297642.3640347,
+            "score": 48.36,
+            "rank": 54,
+            "price": 37.1
         }
     ],
     "KRW-GRT": [
@@ -1195,6 +1165,12 @@
             "score": 48.95,
             "rank": 33,
             "price": 18.8
+        },
+        {
+            "timestamp": 1798297642.364072,
+            "score": 47.29,
+            "rank": 66,
+            "price": 18.9
         }
     ],
     "KRW-IO": [
@@ -1209,6 +1185,12 @@
             "score": 35.94,
             "rank": 144,
             "price": 96.1
+        },
+        {
+            "timestamp": 1798297642.3643897,
+            "score": 34.97,
+            "rank": 179,
+            "price": 96.5
         }
     ],
     "KRW-MOC": [
@@ -1217,6 +1199,12 @@
             "score": 39.09,
             "rank": 122,
             "price": 20.6
+        },
+        {
+            "timestamp": 1798297642.364252,
+            "score": 40.22,
+            "rank": 130,
+            "price": 20.3
         }
     ],
     "KRW-CELO": [
@@ -1231,15 +1219,15 @@
             "score": 50.67,
             "rank": 19,
             "price": 68.6
+        },
+        {
+            "timestamp": 1798297642.3638968,
+            "score": 55.56,
+            "rank": 12,
+            "price": 69.0
         }
     ],
     "KRW-IOTA": [
-        {
-            "timestamp": 1798188227.4279032,
-            "score": 36.95,
-            "rank": 137,
-            "price": 33.5
-        },
         {
             "timestamp": 1798215613.10208,
             "score": 39.05,
@@ -1251,6 +1239,12 @@
             "score": 34.76,
             "rank": 148,
             "price": 32.8
+        },
+        {
+            "timestamp": 1798297642.364412,
+            "score": 33.19,
+            "rank": 188,
+            "price": 32.9
         }
     ],
     "KRW-BONK": [
@@ -1309,6 +1303,12 @@
             "score": 35.61,
             "rank": 156,
             "price": 82500.0
+        },
+        {
+            "timestamp": 1798297642.3641055,
+            "score": 46.33,
+            "rank": 78,
+            "price": 81150.0
         }
     ],
     "KRW-CPOOL": [
@@ -1371,16 +1371,16 @@
     ],
     "KRW-ZRX": [
         {
-            "timestamp": 1798188227.4275155,
-            "score": 60.13,
-            "rank": 3,
-            "price": 86.5
-        },
-        {
             "timestamp": 1798273157.4615023,
             "score": 48.38,
             "rank": 37,
             "price": 85.6
+        },
+        {
+            "timestamp": 1798297642.3639886,
+            "score": 49.77,
+            "rank": 39,
+            "price": 85.3
         }
     ],
     "KRW-CVC": [
@@ -1401,6 +1401,12 @@
             "score": 35.24,
             "rank": 147,
             "price": 14.5
+        },
+        {
+            "timestamp": 1798297642.3642497,
+            "score": 40.3,
+            "rank": 129,
+            "price": 14.3
         }
     ],
     "KRW-SYRUP": [
@@ -1413,16 +1419,16 @@
     ],
     "KRW-XLM": [
         {
-            "timestamp": 1798188227.4276977,
-            "score": 49.25,
-            "rank": 61,
-            "price": 163.0
-        },
-        {
             "timestamp": 1798273157.461514,
             "score": 46.92,
             "rank": 43,
             "price": 156.0
+        },
+        {
+            "timestamp": 1798297642.36389,
+            "score": 55.92,
+            "rank": 10,
+            "price": 158.0
         }
     ],
     "KRW-ARKM": [
@@ -1477,32 +1483,26 @@
             "score": 43.66,
             "rank": 71,
             "price": 2.68
+        },
+        {
+            "timestamp": 1798297642.3641536,
+            "score": 44.13,
+            "rank": 95,
+            "price": 2.61
         }
     ],
     "KRW-ADA": [
-        {
-            "timestamp": 1798146454.4062684,
-            "score": 45.87,
-            "rank": 67,
-            "price": 173.0
-        },
-        {
-            "timestamp": 1798162594.6443539,
-            "score": 44.3,
-            "rank": 112,
-            "price": 175.0
-        },
-        {
-            "timestamp": 1798188227.4275873,
-            "score": 54.69,
-            "rank": 24,
-            "price": 178.0
-        },
         {
             "timestamp": 1798215613.1019986,
             "score": 43.15,
             "rank": 88,
             "price": 175.0
+        },
+        {
+            "timestamp": 1798297642.3642015,
+            "score": 42.82,
+            "rank": 113,
+            "price": 172.0
         }
     ],
     "KRW-A": [
@@ -1527,12 +1527,6 @@
     ],
     "KRW-BLEND": [
         {
-            "timestamp": 1798188227.427863,
-            "score": 41.22,
-            "rank": 122,
-            "price": 50.6
-        },
-        {
             "timestamp": 1798215613.1021535,
             "score": 32.15,
             "rank": 170,
@@ -1549,6 +1543,12 @@
             "score": 43.47,
             "rank": 72,
             "price": 49.7
+        },
+        {
+            "timestamp": 1798297642.3640149,
+            "score": 48.76,
+            "rank": 48,
+            "price": 49.6
         }
     ],
     "KRW-KAT": [
@@ -1595,6 +1595,12 @@
             "score": 49.31,
             "rank": 27,
             "price": 248.0
+        },
+        {
+            "timestamp": 1798297642.363961,
+            "score": 51.65,
+            "rank": 30,
+            "price": 248.0
         }
     ],
     "KRW-BTC": [
@@ -1621,38 +1627,20 @@
             "score": 36.92,
             "rank": 139,
             "price": 66554000.0
+        },
+        {
+            "timestamp": 1798297642.3640938,
+            "score": 46.71,
+            "rank": 74,
+            "price": 66605000.0
         }
     ],
     "KRW-O": [
         {
-            "timestamp": 1798060385.0677962,
-            "score": 50.47,
-            "rank": 31,
-            "price": 240.0
-        },
-        {
-            "timestamp": 1798076636.4198463,
-            "score": 45.78,
-            "rank": 90,
-            "price": 267.0
-        },
-        {
-            "timestamp": 1798100880.0705433,
-            "score": 38.24,
-            "rank": 177,
-            "price": 254.0
-        },
-        {
-            "timestamp": 1798127585.006389,
-            "score": 42.39,
-            "rank": 145,
-            "price": 274.0
-        },
-        {
-            "timestamp": 1798146454.4062817,
-            "score": 45.28,
-            "rank": 73,
-            "price": 279.0
+            "timestamp": 1798297642.3643458,
+            "score": 36.88,
+            "rank": 163,
+            "price": 243.0
         }
     ],
     "KRW-TRUMP": [
@@ -1683,12 +1671,6 @@
     ],
     "KRW-CARV": [
         {
-            "timestamp": 1798188227.4277835,
-            "score": 45.74,
-            "rank": 92,
-            "price": 28.5
-        },
-        {
             "timestamp": 1798215613.1021445,
             "score": 33.54,
             "rank": 165,
@@ -1711,6 +1693,12 @@
             "score": 48.65,
             "rank": 36,
             "price": 28.5
+        },
+        {
+            "timestamp": 1798297642.364057,
+            "score": 47.58,
+            "rank": 61,
+            "price": 28.7
         }
     ],
     "KRW-BCH": [
@@ -1725,6 +1713,12 @@
             "score": 42.62,
             "rank": 79,
             "price": 249900.0
+        },
+        {
+            "timestamp": 1798297642.3640063,
+            "score": 48.95,
+            "rank": 45,
+            "price": 250900.0
         }
     ],
     "KRW-IRYS": [
@@ -1751,15 +1745,15 @@
             "score": 38.98,
             "rank": 124,
             "price": 17.5
+        },
+        {
+            "timestamp": 1798297642.3641164,
+            "score": 45.82,
+            "rank": 82,
+            "price": 18.3
         }
     ],
     "KRW-LSK": [
-        {
-            "timestamp": 1798188227.427828,
-            "score": 43.28,
-            "rank": 110,
-            "price": 161.0
-        },
         {
             "timestamp": 1798215613.10215,
             "score": 32.71,
@@ -1783,6 +1777,12 @@
             "score": 37.54,
             "rank": 135,
             "price": 159.0
+        },
+        {
+            "timestamp": 1798297642.3643177,
+            "score": 37.64,
+            "rank": 154,
+            "price": 158.0
         }
     ],
     "KRW-ETHFI": [
@@ -1809,20 +1809,26 @@
             "score": 41.52,
             "rank": 96,
             "price": 475.0
+        },
+        {
+            "timestamp": 1798297642.3641078,
+            "score": 46.29,
+            "rank": 79,
+            "price": 472.0
         }
     ],
     "KRW-HOLO": [
-        {
-            "timestamp": 1798188227.4276018,
-            "score": 54.1,
-            "rank": 29,
-            "price": 46.0
-        },
         {
             "timestamp": 1798273157.4615607,
             "score": 43.72,
             "rank": 70,
             "price": 45.2
+        },
+        {
+            "timestamp": 1798297642.3640864,
+            "score": 46.97,
+            "rank": 71,
+            "price": 45.1
         }
     ],
     "KRW-YGG": [
@@ -1849,6 +1855,12 @@
             "score": 41.41,
             "rank": 98,
             "price": 24.5
+        },
+        {
+            "timestamp": 1798297642.3642604,
+            "score": 40.07,
+            "rank": 133,
+            "price": 24.3
         }
     ],
     "KRW-DRV": [
@@ -1863,15 +1875,15 @@
             "score": 41.66,
             "rank": 102,
             "price": 440.0
+        },
+        {
+            "timestamp": 1798297642.3641899,
+            "score": 43.25,
+            "rank": 109,
+            "price": 436.0
         }
     ],
     "KRW-0G": [
-        {
-            "timestamp": 1798188227.4275982,
-            "score": 54.23,
-            "rank": 28,
-            "price": 114.0
-        },
         {
             "timestamp": 1798215613.1017897,
             "score": 51.19,
@@ -1895,15 +1907,15 @@
             "score": 55.33,
             "rank": 6,
             "price": 111.0
+        },
+        {
+            "timestamp": 1798297642.363866,
+            "score": 59.4,
+            "rank": 4,
+            "price": 110.0
         }
     ],
     "KRW-PUNDIX": [
-        {
-            "timestamp": 1798188227.4276435,
-            "score": 52.26,
-            "rank": 43,
-            "price": 89.8
-        },
         {
             "timestamp": 1798215613.1021032,
             "score": 38.11,
@@ -1921,6 +1933,12 @@
             "score": 51.31,
             "rank": 27,
             "price": 90.5
+        },
+        {
+            "timestamp": 1798297642.3638825,
+            "score": 56.34,
+            "rank": 8,
+            "price": 91.5
         }
     ],
     "KRW-UNI": [
@@ -1961,6 +1979,12 @@
             "score": 40.64,
             "rank": 110,
             "price": 1327.0
+        },
+        {
+            "timestamp": 1798297642.3641424,
+            "score": 44.42,
+            "rank": 91,
+            "price": 1425.0
         }
     ],
     "KRW-EGLD": [
@@ -1991,12 +2015,6 @@
     ],
     "KRW-PYTH": [
         {
-            "timestamp": 1798188227.427893,
-            "score": 37.99,
-            "rank": 133,
-            "price": 56.5
-        },
-        {
             "timestamp": 1798215613.102051,
             "score": 41.11,
             "rank": 115,
@@ -2019,15 +2037,15 @@
             "score": 44.58,
             "rank": 63,
             "price": 55.3
+        },
+        {
+            "timestamp": 1798297642.3642457,
+            "score": 40.37,
+            "rank": 128,
+            "price": 55.1
         }
     ],
     "KRW-WAVES": [
-        {
-            "timestamp": 1798162594.6441913,
-            "score": 49.51,
-            "rank": 54,
-            "price": 127.0
-        },
         {
             "timestamp": 1798215613.1020744,
             "score": 39.46,
@@ -2045,35 +2063,29 @@
             "score": 47.01,
             "rank": 63,
             "price": 130.0
+        },
+        {
+            "timestamp": 1798297642.3641565,
+            "score": 44.12,
+            "rank": 96,
+            "price": 127.0
         }
     ],
     "KRW-SUN": [
-        {
-            "timestamp": 1798188227.4277275,
-            "score": 47.96,
-            "rank": 71,
-            "price": 17.6
-        },
         {
             "timestamp": 1798273157.4615712,
             "score": 42.99,
             "rank": 76,
             "price": 17.6
+        },
+        {
+            "timestamp": 1798297642.3640814,
+            "score": 47.09,
+            "rank": 69,
+            "price": 17.7
         }
     ],
     "KRW-AKT": [
-        {
-            "timestamp": 1798162594.644429,
-            "score": 38.58,
-            "rank": 153,
-            "price": 490.0
-        },
-        {
-            "timestamp": 1798188227.4278796,
-            "score": 38.67,
-            "rank": 129,
-            "price": 498.0
-        },
         {
             "timestamp": 1798215613.1021373,
             "score": 34.39,
@@ -2091,6 +2103,12 @@
             "score": 46.62,
             "rank": 67,
             "price": 499.0
+        },
+        {
+            "timestamp": 1798297642.3639448,
+            "score": 53.04,
+            "rank": 26,
+            "price": 493.0
         }
     ],
     "KRW-XCN": [
@@ -2203,25 +2221,19 @@
     ],
     "KRW-FLOCK": [
         {
-            "timestamp": 1798188227.4275255,
-            "score": 59.55,
-            "rank": 5,
-            "price": 38.8
-        },
-        {
             "timestamp": 1798273157.4614193,
             "score": 62.24,
             "rank": 1,
             "price": 38.3
+        },
+        {
+            "timestamp": 1798297642.3639064,
+            "score": 55.02,
+            "rank": 15,
+            "price": 37.9
         }
     ],
     "KRW-HBAR": [
-        {
-            "timestamp": 1798188227.4275334,
-            "score": 58.12,
-            "rank": 7,
-            "price": 65.0
-        },
         {
             "timestamp": 1798234102.6492066,
             "score": 45.16,
@@ -2239,6 +2251,12 @@
             "score": 37.84,
             "rank": 133,
             "price": 63.2
+        },
+        {
+            "timestamp": 1798297642.364302,
+            "score": 38.29,
+            "rank": 148,
+            "price": 63.5
         }
     ],
     "KRW-USDG": [
@@ -2267,15 +2285,15 @@
             "score": 42.83,
             "rank": 87,
             "price": 24.5
+        },
+        {
+            "timestamp": 1798297642.364289,
+            "score": 38.93,
+            "rank": 143,
+            "price": 25.3
         }
     ],
     "KRW-META2": [
-        {
-            "timestamp": 1798188227.4278708,
-            "score": 39.9,
-            "rank": 125,
-            "price": 4005.0
-        },
         {
             "timestamp": 1798215613.102082,
             "score": 39.03,
@@ -2299,26 +2317,26 @@
             "score": 28.8,
             "rank": 169,
             "price": 3320.0
+        },
+        {
+            "timestamp": 1798297642.3643842,
+            "score": 35.09,
+            "rank": 177,
+            "price": 3271.0
         }
     ],
     "KRW-ONDO": [
-        {
-            "timestamp": 1798162594.644057,
-            "score": 58.62,
-            "rank": 13,
-            "price": 221.0
-        },
-        {
-            "timestamp": 1798188227.4275677,
-            "score": 55.77,
-            "rank": 18,
-            "price": 221.0
-        },
         {
             "timestamp": 1798234102.6492026,
             "score": 45.43,
             "rank": 61,
             "price": 214.0
+        },
+        {
+            "timestamp": 1798297642.3642333,
+            "score": 41.28,
+            "rank": 123,
+            "price": 210.0
         }
     ],
     "KRW-MOODENG": [
@@ -2343,12 +2361,6 @@
     ],
     "KRW-LAYER": [
         {
-            "timestamp": 1798188227.4276705,
-            "score": 50.92,
-            "rank": 52,
-            "price": 47.8
-        },
-        {
             "timestamp": 1798215613.1020842,
             "score": 38.92,
             "rank": 132,
@@ -2359,6 +2371,12 @@
             "score": 42.06,
             "rank": 83,
             "price": 47.3
+        },
+        {
+            "timestamp": 1798297642.3642278,
+            "score": 41.4,
+            "rank": 121,
+            "price": 47.4
         }
     ],
     "KRW-JTO": [
@@ -2383,16 +2401,16 @@
     ],
     "KRW-ELF": [
         {
-            "timestamp": 1798188227.4278476,
-            "score": 41.72,
-            "rank": 117,
-            "price": 56.0
-        },
-        {
             "timestamp": 1798234102.649082,
             "score": 49.94,
             "rank": 27,
             "price": 56.8
+        },
+        {
+            "timestamp": 1798297642.3639982,
+            "score": 49.57,
+            "rank": 42,
+            "price": 55.9
         }
     ],
     "KRW-SEI": [
@@ -2407,34 +2425,34 @@
             "score": 43.27,
             "rank": 82,
             "price": 41.6
+        },
+        {
+            "timestamp": 1798297642.3640912,
+            "score": 46.78,
+            "rank": 73,
+            "price": 41.4
         }
     ],
     "KRW-SENT": [
-        {
-            "timestamp": 1798162594.6443927,
-            "score": 42.15,
-            "rank": 131,
-            "price": 38.0
-        },
         {
             "timestamp": 1798234102.6493652,
             "score": 37.75,
             "rank": 139,
             "price": 37.3
+        },
+        {
+            "timestamp": 1798297642.3642635,
+            "score": 40.06,
+            "rank": 134,
+            "price": 36.1
         }
     ],
     "KRW-PRL": [
         {
-            "timestamp": 1798162594.6442978,
-            "score": 46.15,
-            "rank": 87,
-            "price": 70.9
-        },
-        {
-            "timestamp": 1798188227.4278052,
-            "score": 44.69,
-            "rank": 101,
-            "price": 71.1
+            "timestamp": 1798297642.3640041,
+            "score": 49.23,
+            "rank": 44,
+            "price": 76.6
         }
     ],
     "KRW-MANTRA": [
@@ -2479,31 +2497,19 @@
     ],
     "KRW-PENDLE": [
         {
-            "timestamp": 1798146454.4062667,
-            "score": 45.9,
-            "rank": 66,
-            "price": 1248.0
-        },
-        {
-            "timestamp": 1798162594.6442528,
-            "score": 47.98,
-            "rank": 73,
-            "price": 1269.0
-        },
-        {
             "timestamp": 1798215613.1019006,
             "score": 46.85,
             "rank": 47,
             "price": 1286.0
+        },
+        {
+            "timestamp": 1798297642.3640537,
+            "score": 47.68,
+            "rank": 60,
+            "price": 1284.0
         }
     ],
     "KRW-WAXP": [
-        {
-            "timestamp": 1798188227.4277182,
-            "score": 48.16,
-            "rank": 68,
-            "price": 4.14
-        },
         {
             "timestamp": 1798215613.1021223,
             "score": 35.77,
@@ -2527,6 +2533,12 @@
             "score": 37.91,
             "rank": 132,
             "price": 4.07
+        },
+        {
+            "timestamp": 1798297642.3643212,
+            "score": 37.43,
+            "rank": 155,
+            "price": 4.1
         }
     ],
     "KRW-USDT": [
@@ -2561,15 +2573,15 @@
             "score": 51.77,
             "rank": 13,
             "price": 85.7
+        },
+        {
+            "timestamp": 1798297642.3641112,
+            "score": 46.28,
+            "rank": 80,
+            "price": 88.3
         }
     ],
     "KRW-BERA": [
-        {
-            "timestamp": 1798188227.427815,
-            "score": 43.98,
-            "rank": 105,
-            "price": 93.7
-        },
         {
             "timestamp": 1798215613.102093,
             "score": 38.62,
@@ -2587,6 +2599,12 @@
             "score": 28.95,
             "rank": 167,
             "price": 91.1
+        },
+        {
+            "timestamp": 1798297642.3642728,
+            "score": 39.43,
+            "rank": 137,
+            "price": 94.6
         }
     ],
     "KRW-GRVT": [
@@ -2631,37 +2649,13 @@
     ],
     "KRW-AERO": [
         {
-            "timestamp": 1798127585.0059543,
-            "score": 58.31,
+            "timestamp": 1798297642.3638859,
+            "score": 56.09,
             "rank": 9,
-            "price": 531.0
-        },
-        {
-            "timestamp": 1798146454.4062045,
-            "score": 49.08,
-            "rank": 46,
-            "price": 526.0
-        },
-        {
-            "timestamp": 1798162594.6440787,
-            "score": 54.01,
-            "rank": 22,
-            "price": 544.0
-        },
-        {
-            "timestamp": 1798188227.4275007,
-            "score": 63.92,
-            "rank": 1,
-            "price": 552.0
+            "price": 553.0
         }
     ],
     "KRW-XRP": [
-        {
-            "timestamp": 1798188227.4277465,
-            "score": 47.26,
-            "rank": 77,
-            "price": 1104.0
-        },
         {
             "timestamp": 1798215613.1019042,
             "score": 46.78,
@@ -2673,15 +2667,15 @@
             "score": 38.9,
             "rank": 125,
             "price": 1089.0
+        },
+        {
+            "timestamp": 1798297642.3641238,
+            "score": 45.77,
+            "rank": 84,
+            "price": 1088.0
         }
     ],
     "KRW-PEPE": [
-        {
-            "timestamp": 1798188227.427695,
-            "score": 49.29,
-            "rank": 60,
-            "price": 0.0053
-        },
         {
             "timestamp": 1798248904.0166085,
             "score": 44.58,
@@ -2693,35 +2687,29 @@
             "score": 48.97,
             "rank": 32,
             "price": 0.00528
+        },
+        {
+            "timestamp": 1798297642.3641677,
+            "score": 43.91,
+            "rank": 101,
+            "price": 0.00525
         }
     ],
     "KRW-PIEVERSE": [
-        {
-            "timestamp": 1798162594.6443942,
-            "score": 41.81,
-            "rank": 132,
-            "price": 5200.0
-        },
-        {
-            "timestamp": 1798188227.4277248,
-            "score": 47.96,
-            "rank": 70,
-            "price": 5375.0
-        },
         {
             "timestamp": 1798248904.0166597,
             "score": 42.31,
             "rank": 102,
             "price": 5390.0
+        },
+        {
+            "timestamp": 1798297642.3639643,
+            "score": 51.3,
+            "rank": 31,
+            "price": 5905.0
         }
     ],
     "KRW-META": [
-        {
-            "timestamp": 1798188227.4275305,
-            "score": 59.32,
-            "rank": 6,
-            "price": 7.33
-        },
         {
             "timestamp": 1798215613.1017632,
             "score": 59.25,
@@ -2732,6 +2720,12 @@
             "timestamp": 1798248904.0163527,
             "score": 61.55,
             "rank": 2,
+            "price": 7.42
+        },
+        {
+            "timestamp": 1798297642.3638487,
+            "score": 62.43,
+            "rank": 1,
             "price": 7.42
         }
     ],
@@ -2757,16 +2751,10 @@
     ],
     "KRW-TOSHI": [
         {
-            "timestamp": 1798127585.0064015,
-            "score": 40.77,
-            "rank": 151,
-            "price": 0.0944
-        },
-        {
-            "timestamp": 1798188227.4279184,
-            "score": 35.61,
-            "rank": 142,
-            "price": 0.093
+            "timestamp": 1798297642.3641734,
+            "score": 43.74,
+            "rank": 103,
+            "price": 0.0918
         }
     ],
     "KRW-PLUME": [
@@ -2781,41 +2769,29 @@
             "score": 44.73,
             "rank": 60,
             "price": 11.9
+        },
+        {
+            "timestamp": 1798297642.364126,
+            "score": 45.51,
+            "rank": 85,
+            "price": 11.8
         }
     ],
     "KRW-CFG": [
-        {
-            "timestamp": 1798162594.6443741,
-            "score": 43.11,
-            "rank": 122,
-            "price": 78.1
-        },
-        {
-            "timestamp": 1798188227.4278316,
-            "score": 43.15,
-            "rank": 111,
-            "price": 79.5
-        },
         {
             "timestamp": 1798234102.649274,
             "score": 42.74,
             "rank": 89,
             "price": 81.3
+        },
+        {
+            "timestamp": 1798297642.3639033,
+            "score": 55.05,
+            "rank": 14,
+            "price": 79.0
         }
     ],
     "KRW-AAVE": [
-        {
-            "timestamp": 1798162594.6443617,
-            "score": 43.96,
-            "rank": 116,
-            "price": 127200.0
-        },
-        {
-            "timestamp": 1798188227.4278126,
-            "score": 44.06,
-            "rank": 104,
-            "price": 130300.0
-        },
         {
             "timestamp": 1798215613.1020155,
             "score": 42.5,
@@ -2833,6 +2809,12 @@
             "score": 45.52,
             "rank": 77,
             "price": 129400.0
+        },
+        {
+            "timestamp": 1798297642.3638747,
+            "score": 57.03,
+            "rank": 6,
+            "price": 127700.0
         }
     ],
     "KRW-BOUNTY": [
@@ -2854,6 +2836,12 @@
             "timestamp": 1798273157.461685,
             "score": 35.37,
             "rank": 146,
+            "price": 30.9
+        },
+        {
+            "timestamp": 1798297642.3644242,
+            "score": 32.82,
+            "rank": 192,
             "price": 30.9
         }
     ],
@@ -2901,6 +2889,12 @@
             "score": 31.46,
             "rank": 159,
             "price": 3.54
+        },
+        {
+            "timestamp": 1798297642.3644435,
+            "score": 28.19,
+            "rank": 200,
+            "price": 3.56
         }
     ],
     "KRW-OPEN": [
@@ -2925,18 +2919,6 @@
     ],
     "KRW-XPL": [
         {
-            "timestamp": 1798162594.644012,
-            "score": 62.29,
-            "rank": 1,
-            "price": 35.3
-        },
-        {
-            "timestamp": 1798188227.427616,
-            "score": 53.2,
-            "rank": 34,
-            "price": 35.5
-        },
-        {
             "timestamp": 1798215613.101795,
             "score": 51.02,
             "rank": 14,
@@ -2947,6 +2929,12 @@
             "score": 54.94,
             "rank": 7,
             "price": 34.5
+        },
+        {
+            "timestamp": 1798297642.3638709,
+            "score": 57.93,
+            "rank": 5,
+            "price": 32.7
         }
     ],
     "KRW-LA": [
@@ -2967,15 +2955,15 @@
             "score": 34.02,
             "rank": 152,
             "price": 43.8
+        },
+        {
+            "timestamp": 1798297642.364223,
+            "score": 41.5,
+            "rank": 119,
+            "price": 44.2
         }
     ],
     "KRW-BORA": [
-        {
-            "timestamp": 1798188227.4279416,
-            "score": 33.33,
-            "rank": 150,
-            "price": 24.0
-        },
         {
             "timestamp": 1798215613.1021483,
             "score": 32.85,
@@ -2999,15 +2987,15 @@
             "score": 27.66,
             "rank": 170,
             "price": 23.8
+        },
+        {
+            "timestamp": 1798297642.3643405,
+            "score": 37.03,
+            "rank": 161,
+            "price": 23.9
         }
     ],
     "KRW-CRO": [
-        {
-            "timestamp": 1798162594.6444328,
-            "score": 38.27,
-            "rank": 155,
-            "price": 44.7
-        },
         {
             "timestamp": 1798215613.1020858,
             "score": 38.85,
@@ -3025,6 +3013,12 @@
             "score": 59.19,
             "rank": 3,
             "price": 44.7
+        },
+        {
+            "timestamp": 1798297642.3639488,
+            "score": 52.92,
+            "rank": 27,
+            "price": 44.3
         }
     ],
     "KRW-RLUSD": [
@@ -3117,15 +3111,15 @@
             "score": 40.43,
             "rank": 110,
             "price": 271.0
+        },
+        {
+            "timestamp": 1798297642.3644102,
+            "score": 33.3,
+            "rank": 187,
+            "price": 269.0
         }
     ],
     "KRW-COMP": [
-        {
-            "timestamp": 1798162594.6442306,
-            "score": 48.25,
-            "rank": 67,
-            "price": 13600.0
-        },
         {
             "timestamp": 1798215613.1020217,
             "score": 42.34,
@@ -3143,6 +3137,12 @@
             "score": 39.43,
             "rank": 121,
             "price": 13730.0
+        },
+        {
+            "timestamp": 1798297642.364315,
+            "score": 37.7,
+            "rank": 153,
+            "price": 13650.0
         }
     ],
     "KRW-SKR": [
@@ -3175,12 +3175,6 @@
     ],
     "KRW-ENS": [
         {
-            "timestamp": 1798162594.6443639,
-            "score": 43.9,
-            "rank": 117,
-            "price": 3979.0
-        },
-        {
             "timestamp": 1798215613.1019678,
             "score": 44.4,
             "rank": 73,
@@ -3190,6 +3184,12 @@
             "timestamp": 1798234102.6493318,
             "score": 40.06,
             "rank": 119,
+            "price": 3965.0
+        },
+        {
+            "timestamp": 1798297642.3641922,
+            "score": 43.15,
+            "rank": 110,
             "price": 3965.0
         }
     ],
@@ -3205,6 +3205,12 @@
             "score": 41.7,
             "rank": 106,
             "price": 19380.0
+        },
+        {
+            "timestamp": 1798297642.3641307,
+            "score": 45.16,
+            "rank": 87,
+            "price": 18900.0
         }
     ],
     "KRW-VET": [
@@ -3225,15 +3231,15 @@
             "score": 31.62,
             "rank": 158,
             "price": 6.01
+        },
+        {
+            "timestamp": 1798297642.364299,
+            "score": 38.38,
+            "rank": 147,
+            "price": 5.98
         }
     ],
     "KRW-SLX": [
-        {
-            "timestamp": 1798188227.4276643,
-            "score": 51.09,
-            "rank": 50,
-            "price": 31.8
-        },
         {
             "timestamp": 1798215613.1019146,
             "score": 46.42,
@@ -3251,15 +3257,15 @@
             "score": 30.59,
             "rank": 161,
             "price": 29.2
+        },
+        {
+            "timestamp": 1798297642.3641448,
+            "score": 44.41,
+            "rank": 92,
+            "price": 29.8
         }
     ],
     "KRW-KITE": [
-        {
-            "timestamp": 1798188227.4277668,
-            "score": 46.33,
-            "rank": 85,
-            "price": 86.2
-        },
         {
             "timestamp": 1798234102.6493413,
             "score": 39.5,
@@ -3277,6 +3283,12 @@
             "score": 40.78,
             "rank": 105,
             "price": 85.2
+        },
+        {
+            "timestamp": 1798297642.3643618,
+            "score": 36.41,
+            "rank": 168,
+            "price": 85.0
         }
     ],
     "KRW-MASK": [
@@ -3473,6 +3485,12 @@
             "score": 43.45,
             "rank": 91,
             "price": 6.68
+        },
+        {
+            "timestamp": 1798297642.363926,
+            "score": 53.91,
+            "rank": 21,
+            "price": 6.9
         }
     ],
     "KRW-CYBER": [
@@ -3491,12 +3509,6 @@
     ],
     "KRW-QKC": [
         {
-            "timestamp": 1798188227.4276497,
-            "score": 52.15,
-            "rank": 45,
-            "price": 2.29
-        },
-        {
             "timestamp": 1798215613.1017656,
             "score": 55.15,
             "rank": 3,
@@ -3513,6 +3525,12 @@
             "score": 47.64,
             "rank": 52,
             "price": 2.32
+        },
+        {
+            "timestamp": 1798297642.3639834,
+            "score": 50.16,
+            "rank": 37,
+            "price": 2.31
         }
     ],
     "KRW-BREV": [
@@ -3537,12 +3555,6 @@
     ],
     "KRW-SAHARA": [
         {
-            "timestamp": 1798188227.4279504,
-            "score": 31.68,
-            "rank": 153,
-            "price": 5.14
-        },
-        {
             "timestamp": 1798215613.1021235,
             "score": 35.73,
             "rank": 155,
@@ -3559,32 +3571,20 @@
             "score": 41.3,
             "rank": 99,
             "price": 5.17
+        },
+        {
+            "timestamp": 1798297642.3643281,
+            "score": 37.41,
+            "rank": 157,
+            "price": 5.25
         }
     ],
     "KRW-1INCH": [
         {
-            "timestamp": 1798076636.4198508,
-            "score": 45.57,
-            "rank": 92,
-            "price": 67.5
-        },
-        {
-            "timestamp": 1798127585.0060437,
-            "score": 54.76,
-            "rank": 35,
-            "price": 70.3
-        },
-        {
-            "timestamp": 1798146454.4061952,
-            "score": 50.16,
-            "rank": 41,
-            "price": 68.4
-        },
-        {
-            "timestamp": 1798162594.6444275,
-            "score": 38.77,
-            "rank": 152,
-            "price": 68.8
+            "timestamp": 1798297642.3642123,
+            "score": 41.94,
+            "rank": 116,
+            "price": 68.7
         }
     ],
     "KRW-MTL": [
@@ -3605,15 +3605,15 @@
             "score": 41.86,
             "rank": 90,
             "price": 244.0
+        },
+        {
+            "timestamp": 1798297642.3639584,
+            "score": 52.71,
+            "rank": 29,
+            "price": 249.0
         }
     ],
     "KRW-STRAX": [
-        {
-            "timestamp": 1798162594.6443303,
-            "score": 45.16,
-            "rank": 101,
-            "price": 7.81
-        },
         {
             "timestamp": 1798215613.1019425,
             "score": 45.32,
@@ -3631,6 +3631,12 @@
             "score": 47.43,
             "rank": 55,
             "price": 7.81
+        },
+        {
+            "timestamp": 1798297642.3642693,
+            "score": 39.81,
+            "rank": 136,
+            "price": 7.65
         }
     ],
     "KRW-DOS": [
@@ -3651,6 +3657,12 @@
             "score": 42.23,
             "rank": 82,
             "price": 74.6
+        },
+        {
+            "timestamp": 1798297642.3641646,
+            "score": 43.94,
+            "rank": 100,
+            "price": 74.3
         }
     ],
     "KRW-ANIME": [
@@ -3725,6 +3737,12 @@
             "score": 46.73,
             "rank": 48,
             "price": 104.0
+        },
+        {
+            "timestamp": 1798297642.3642051,
+            "score": 42.76,
+            "rank": 114,
+            "price": 105.0
         }
     ],
     "KRW-AGLD": [
@@ -3751,6 +3769,12 @@
             "score": 51.84,
             "rank": 12,
             "price": 146.0
+        },
+        {
+            "timestamp": 1798297642.3643076,
+            "score": 37.85,
+            "rank": 150,
+            "price": 144.0
         }
     ],
     "KRW-INJ": [
@@ -3771,6 +3795,12 @@
             "score": 49.13,
             "rank": 30,
             "price": 6995.0
+        },
+        {
+            "timestamp": 1798297642.3642838,
+            "score": 38.95,
+            "rank": 141,
+            "price": 6950.0
         }
     ],
     "KRW-OP": [
@@ -3811,6 +3841,12 @@
             "score": 50.51,
             "rank": 20,
             "price": 22.9
+        },
+        {
+            "timestamp": 1798297642.3641849,
+            "score": 43.56,
+            "rank": 107,
+            "price": 22.0
         }
     ],
     "KRW-ID": [
@@ -3819,6 +3855,12 @@
             "score": 42.9,
             "rank": 98,
             "price": 24.7
+        },
+        {
+            "timestamp": 1798297642.3644419,
+            "score": 30.44,
+            "rank": 199,
+            "price": 28.2
         }
     ],
     "KRW-NXPC": [
@@ -3899,6 +3941,12 @@
             "score": 36.3,
             "rank": 142,
             "price": 30.8
+        },
+        {
+            "timestamp": 1798297642.3640218,
+            "score": 48.66,
+            "rank": 50,
+            "price": 31.4
         }
     ],
     "KRW-PUMP": [
@@ -3919,15 +3967,15 @@
             "score": 41.1,
             "rank": 114,
             "price": 4.27
+        },
+        {
+            "timestamp": 1798297642.364356,
+            "score": 36.72,
+            "rank": 166,
+            "price": 4.16
         }
     ],
     "KRW-DATA": [
-        {
-            "timestamp": 1798188227.4278684,
-            "score": 40.23,
-            "rank": 124,
-            "price": 81.2
-        },
         {
             "timestamp": 1798248904.0167663,
             "score": 36.72,
@@ -3939,15 +3987,15 @@
             "score": 28.92,
             "rank": 168,
             "price": 80.5
+        },
+        {
+            "timestamp": 1798297642.364428,
+            "score": 32.8,
+            "rank": 194,
+            "price": 79.4
         }
     ],
     "KRW-TREE": [
-        {
-            "timestamp": 1798188227.4276586,
-            "score": 52.04,
-            "rank": 48,
-            "price": 32.5
-        },
         {
             "timestamp": 1798215613.1019351,
             "score": 45.43,
@@ -3971,6 +4019,12 @@
             "score": 45.14,
             "rank": 56,
             "price": 31.1
+        },
+        {
+            "timestamp": 1798297642.3639169,
+            "score": 54.47,
+            "rank": 18,
+            "price": 31.3
         }
     ],
     "KRW-MBL": [
@@ -4029,12 +4083,6 @@
     ],
     "KRW-GAME2": [
         {
-            "timestamp": 1798188227.4275212,
-            "score": 59.69,
-            "rank": 4,
-            "price": 1.03
-        },
-        {
             "timestamp": 1798215613.1017745,
             "score": 53.22,
             "rank": 6,
@@ -4051,15 +4099,15 @@
             "score": 51.57,
             "rank": 25,
             "price": 1.02
+        },
+        {
+            "timestamp": 1798297642.3640993,
+            "score": 46.48,
+            "rank": 76,
+            "price": 0.999
         }
     ],
     "KRW-MIRA": [
-        {
-            "timestamp": 1798162594.64425,
-            "score": 48.02,
-            "rank": 72,
-            "price": 34.9
-        },
         {
             "timestamp": 1798215613.1020765,
             "score": 39.38,
@@ -4077,21 +4125,15 @@
             "score": 37.95,
             "rank": 134,
             "price": 35.2
+        },
+        {
+            "timestamp": 1798297642.3642197,
+            "score": 41.86,
+            "rank": 118,
+            "price": 33.9
         }
     ],
     "KRW-EDGE": [
-        {
-            "timestamp": 1798162594.6443186,
-            "score": 45.58,
-            "rank": 96,
-            "price": 86.9
-        },
-        {
-            "timestamp": 1798188227.4277298,
-            "score": 47.84,
-            "rank": 72,
-            "price": 87.3
-        },
         {
             "timestamp": 1798234102.6492138,
             "score": 44.83,
@@ -4103,6 +4145,12 @@
             "score": 37.55,
             "rank": 140,
             "price": 88.3
+        },
+        {
+            "timestamp": 1798297642.3642962,
+            "score": 38.63,
+            "rank": 146,
+            "price": 88.0
         }
     ],
     "KRW-VANA": [
@@ -4117,6 +4165,12 @@
             "score": 45.19,
             "rank": 55,
             "price": 867.0
+        },
+        {
+            "timestamp": 1798297642.36431,
+            "score": 37.83,
+            "rank": 151,
+            "price": 858.0
         }
     ],
     "KRW-AVAX": [
@@ -4167,12 +4221,6 @@
     ],
     "KRW-SPK": [
         {
-            "timestamp": 1798188227.4278507,
-            "score": 41.5,
-            "rank": 118,
-            "price": 20.4
-        },
-        {
             "timestamp": 1798215613.1020627,
             "score": 40.52,
             "rank": 121,
@@ -4189,15 +4237,15 @@
             "score": 36.81,
             "rank": 140,
             "price": 20.0
+        },
+        {
+            "timestamp": 1798297642.3643687,
+            "score": 35.88,
+            "rank": 171,
+            "price": 20.0
         }
     ],
     "KRW-HP": [
-        {
-            "timestamp": 1798188227.4275591,
-            "score": 56.89,
-            "rank": 15,
-            "price": 7.14
-        },
         {
             "timestamp": 1798234102.649009,
             "score": 59.91,
@@ -4215,15 +4263,15 @@
             "score": 53.75,
             "rank": 9,
             "price": 7.23
+        },
+        {
+            "timestamp": 1798297642.3642757,
+            "score": 39.21,
+            "rank": 138,
+            "price": 7.14
         }
     ],
     "KRW-SPX": [
-        {
-            "timestamp": 1798188227.4276865,
-            "score": 49.46,
-            "rank": 57,
-            "price": 364.0
-        },
         {
             "timestamp": 1798234102.649205,
             "score": 45.3,
@@ -4241,35 +4289,29 @@
             "score": 34.53,
             "rank": 150,
             "price": 357.0
+        },
+        {
+            "timestamp": 1798297642.364407,
+            "score": 33.44,
+            "rank": 186,
+            "price": 355.0
         }
     ],
     "KRW-GLM": [
-        {
-            "timestamp": 1798162594.6440985,
-            "score": 52.52,
-            "rank": 30,
-            "price": 101.0
-        },
-        {
-            "timestamp": 1798188227.4275436,
-            "score": 57.59,
-            "rank": 10,
-            "price": 102.0
-        },
         {
             "timestamp": 1798248904.0166333,
             "score": 43.4,
             "rank": 92,
             "price": 99.2
+        },
+        {
+            "timestamp": 1798297642.3641703,
+            "score": 43.84,
+            "rank": 102,
+            "price": 99.6
         }
     ],
     "KRW-ARDR": [
-        {
-            "timestamp": 1798188227.4275894,
-            "score": 54.64,
-            "rank": 25,
-            "price": 25.1
-        },
         {
             "timestamp": 1798215613.1018667,
             "score": 48.43,
@@ -4281,6 +4323,12 @@
             "score": 40.81,
             "rank": 104,
             "price": 24.9
+        },
+        {
+            "timestamp": 1798297642.3644028,
+            "score": 33.91,
+            "rank": 184,
+            "price": 24.7
         }
     ],
     "KRW-CFX": [
@@ -4321,6 +4369,12 @@
             "score": 44.88,
             "rank": 59,
             "price": 8.25
+        },
+        {
+            "timestamp": 1798297642.3640964,
+            "score": 46.5,
+            "rank": 75,
+            "price": 8.21
         }
     ],
     "KRW-ICX": [
@@ -4383,18 +4437,6 @@
     ],
     "KRW-AZTEC": [
         {
-            "timestamp": 1798162594.6442082,
-            "score": 49.0,
-            "rank": 60,
-            "price": 10.7
-        },
-        {
-            "timestamp": 1798188227.4276052,
-            "score": 54.06,
-            "rank": 30,
-            "price": 11.1
-        },
-        {
             "timestamp": 1798234102.6492815,
             "score": 42.55,
             "rank": 92,
@@ -4405,6 +4447,12 @@
             "score": 44.01,
             "rank": 86,
             "price": 10.9
+        },
+        {
+            "timestamp": 1798297642.364012,
+            "score": 48.83,
+            "rank": 47,
+            "price": 11.4
         }
     ],
     "KRW-SHIB": [
@@ -4425,15 +4473,15 @@
             "score": 47.75,
             "rank": 51,
             "price": 0.00434
+        },
+        {
+            "timestamp": 1798297642.363971,
+            "score": 50.79,
+            "rank": 33,
+            "price": 0.00427
         }
     ],
     "KRW-FF": [
-        {
-            "timestamp": 1798162594.6442957,
-            "score": 46.16,
-            "rank": 86,
-            "price": 57.0
-        },
         {
             "timestamp": 1798215613.101974,
             "score": 44.3,
@@ -4445,15 +4493,15 @@
             "score": 42.69,
             "rank": 101,
             "price": 57.9
+        },
+        {
+            "timestamp": 1798297642.3641334,
+            "score": 45.03,
+            "rank": 88,
+            "price": 54.7
         }
     ],
     "KRW-MEGA": [
-        {
-            "timestamp": 1798162594.6442206,
-            "score": 48.46,
-            "rank": 64,
-            "price": 49.0
-        },
         {
             "timestamp": 1798234102.6490624,
             "score": 51.34,
@@ -4465,15 +4513,15 @@
             "score": 55.68,
             "rank": 9,
             "price": 50.2
+        },
+        {
+            "timestamp": 1798297642.3641284,
+            "score": 45.22,
+            "rank": 86,
+            "price": 49.4
         }
     ],
     "KRW-TFUEL": [
-        {
-            "timestamp": 1798162594.6444032,
-            "score": 41.2,
-            "rank": 137,
-            "price": 7.86
-        },
         {
             "timestamp": 1798215613.101827,
             "score": 49.61,
@@ -4491,6 +4539,12 @@
             "score": 55.08,
             "rank": 12,
             "price": 8.0
+        },
+        {
+            "timestamp": 1798297642.3639946,
+            "score": 49.58,
+            "rank": 41,
+            "price": 7.87
         }
     ],
     "KRW-DEEP": [
@@ -4527,22 +4581,16 @@
     ],
     "KRW-CAP": [
         {
-            "timestamp": 1798162594.6442587,
-            "score": 47.95,
-            "rank": 74,
-            "price": 128.0
-        },
-        {
-            "timestamp": 1798188227.42758,
-            "score": 54.8,
-            "rank": 22,
-            "price": 132.0
-        },
-        {
             "timestamp": 1798234102.6492298,
             "score": 44.56,
             "rank": 71,
             "price": 144.0
+        },
+        {
+            "timestamp": 1798297642.3640285,
+            "score": 48.48,
+            "rank": 52,
+            "price": 145.0
         }
     ],
     "KRW-KAVA": [
@@ -4551,29 +4599,29 @@
             "score": 41.19,
             "rank": 105,
             "price": 41.6
+        },
+        {
+            "timestamp": 1798297642.3643756,
+            "score": 35.81,
+            "rank": 173,
+            "price": 42.0
         }
     ],
     "KRW-IMX": [
-        {
-            "timestamp": 1798162594.64406,
-            "score": 56.75,
-            "rank": 14,
-            "price": 97.9
-        },
         {
             "timestamp": 1798215613.1019285,
             "score": 45.84,
             "rank": 56,
             "price": 97.0
+        },
+        {
+            "timestamp": 1798297642.3641512,
+            "score": 44.31,
+            "rank": 94,
+            "price": 95.7
         }
     ],
     "KRW-NEAR": [
-        {
-            "timestamp": 1798188227.4277685,
-            "score": 46.25,
-            "rank": 86,
-            "price": 3074.0
-        },
         {
             "timestamp": 1798234102.6493087,
             "score": 41.18,
@@ -4585,21 +4633,15 @@
             "score": 39.62,
             "rank": 118,
             "price": 3038.0
+        },
+        {
+            "timestamp": 1798297642.3641953,
+            "score": 42.89,
+            "rank": 111,
+            "price": 3006.0
         }
     ],
     "KRW-USDC": [
-        {
-            "timestamp": 1798162594.6444016,
-            "score": 41.21,
-            "rank": 136,
-            "price": 1348.0
-        },
-        {
-            "timestamp": 1798188227.4278414,
-            "score": 42.33,
-            "rank": 115,
-            "price": 1347.0
-        },
         {
             "timestamp": 1798215613.1019607,
             "score": 44.5,
@@ -4611,6 +4653,12 @@
             "score": 47.99,
             "rank": 40,
             "price": 1352.0
+        },
+        {
+            "timestamp": 1798297642.364063,
+            "score": 47.49,
+            "rank": 63,
+            "price": 1350.0
         }
     ],
     "KRW-BLAST": [
@@ -4659,12 +4707,6 @@
     ],
     "KRW-ATH": [
         {
-            "timestamp": 1798188227.4278107,
-            "score": 44.14,
-            "rank": 103,
-            "price": 3.76
-        },
-        {
             "timestamp": 1798215613.1020324,
             "score": 41.8,
             "rank": 105,
@@ -4680,6 +4722,12 @@
             "timestamp": 1798273157.4616237,
             "score": 40.54,
             "rank": 108,
+            "price": 3.72
+        },
+        {
+            "timestamp": 1798297642.3643346,
+            "score": 37.08,
+            "rank": 159,
             "price": 3.72
         }
     ],
@@ -4701,6 +4749,12 @@
             "score": 39.0,
             "rank": 123,
             "price": 39.0
+        },
+        {
+            "timestamp": 1798297642.3641026,
+            "score": 46.38,
+            "rank": 77,
+            "price": 39.6
         }
     ],
     "KRW-ZETA": [
@@ -4733,31 +4787,19 @@
     ],
     "KRW-MANA": [
         {
-            "timestamp": 1798162594.6443124,
-            "score": 45.94,
-            "rank": 93,
-            "price": 64.1
-        },
-        {
-            "timestamp": 1798188227.427912,
-            "score": 36.66,
-            "rank": 140,
-            "price": 64.4
-        },
-        {
             "timestamp": 1798234102.6494253,
             "score": 31.69,
             "rank": 175,
             "price": 63.4
+        },
+        {
+            "timestamp": 1798297642.364437,
+            "score": 30.89,
+            "rank": 197,
+            "price": 63.4
         }
     ],
     "KRW-MORPHO": [
-        {
-            "timestamp": 1798162594.64418,
-            "score": 49.84,
-            "rank": 50,
-            "price": 2084.0
-        },
         {
             "timestamp": 1798215613.1019754,
             "score": 44.17,
@@ -4769,6 +4811,12 @@
             "score": 37.4,
             "rank": 145,
             "price": 2115.0
+        },
+        {
+            "timestamp": 1798297642.3639915,
+            "score": 49.76,
+            "rank": 40,
+            "price": 2142.0
         }
     ],
     "KRW-AUCTION": [
@@ -4795,6 +4843,12 @@
             "score": 44.28,
             "rank": 68,
             "price": 2877.0
+        },
+        {
+            "timestamp": 1798297642.364139,
+            "score": 44.46,
+            "rank": 90,
+            "price": 2794.0
         }
     ],
     "KRW-T": [
@@ -4821,15 +4875,15 @@
             "score": 49.1,
             "rank": 31,
             "price": 4.88
+        },
+        {
+            "timestamp": 1798297642.3642406,
+            "score": 40.76,
+            "rank": 126,
+            "price": 4.74
         }
     ],
     "KRW-TRX": [
-        {
-            "timestamp": 1798188227.4278224,
-            "score": 43.52,
-            "rank": 108,
-            "price": 385.0
-        },
         {
             "timestamp": 1798248904.0166614,
             "score": 42.31,
@@ -4841,6 +4895,12 @@
             "score": 49.33,
             "rank": 26,
             "price": 387.0
+        },
+        {
+            "timestamp": 1798297642.3640695,
+            "score": 47.31,
+            "rank": 65,
+            "price": 386.0
         }
     ],
     "KRW-THETA": [
@@ -4877,22 +4937,10 @@
     ],
     "KRW-RENDER": [
         {
-            "timestamp": 1798076636.4197545,
-            "score": 49.86,
-            "rank": 52,
-            "price": 1393.0
-        },
-        {
-            "timestamp": 1798127585.0062144,
-            "score": 49.14,
-            "rank": 89,
-            "price": 1437.0
-        },
-        {
-            "timestamp": 1798162594.6442404,
-            "score": 48.13,
-            "rank": 69,
-            "price": 1417.0
+            "timestamp": 1798297642.364392,
+            "score": 34.93,
+            "rank": 180,
+            "price": 1386.0
         }
     ],
     "KRW-DKA": [
@@ -4927,6 +4975,12 @@
             "score": 44.4,
             "rank": 65,
             "price": 119.0
+        },
+        {
+            "timestamp": 1798297642.3640606,
+            "score": 47.51,
+            "rank": 62,
+            "price": 118.0
         }
     ],
     "KRW-AWE": [
@@ -4961,15 +5015,15 @@
             "score": 41.99,
             "rank": 85,
             "price": 591.0
+        },
+        {
+            "timestamp": 1798297642.3641624,
+            "score": 43.97,
+            "rank": 99,
+            "price": 594.0
         }
     ],
     "KRW-ORDER": [
-        {
-            "timestamp": 1798188227.4276834,
-            "score": 49.6,
-            "rank": 56,
-            "price": 26.5
-        },
         {
             "timestamp": 1798215613.1020665,
             "score": 39.96,
@@ -4987,6 +5041,12 @@
             "score": 49.17,
             "rank": 29,
             "price": 27.5
+        },
+        {
+            "timestamp": 1798297642.3640442,
+            "score": 48.01,
+            "rank": 57,
+            "price": 26.0
         }
     ],
     "KRW-ARB": [
@@ -5027,6 +5087,12 @@
             "score": 42.78,
             "rank": 77,
             "price": 1.47
+        },
+        {
+            "timestamp": 1798297642.3644152,
+            "score": 33.02,
+            "rank": 189,
+            "price": 1.44
         }
     ],
     "KRW-RAY": [
@@ -5053,21 +5119,15 @@
             "score": 38.47,
             "rank": 128,
             "price": 1829.0
+        },
+        {
+            "timestamp": 1798297642.3642573,
+            "score": 40.13,
+            "rank": 132,
+            "price": 1815.0
         }
     ],
     "KRW-CTC": [
-        {
-            "timestamp": 1798162594.6444457,
-            "score": 36.5,
-            "rank": 162,
-            "price": 90.8
-        },
-        {
-            "timestamp": 1798188227.4279358,
-            "score": 34.33,
-            "rank": 148,
-            "price": 87.5
-        },
         {
             "timestamp": 1798215613.1020963,
             "score": 38.45,
@@ -5079,15 +5139,15 @@
             "score": 36.18,
             "rank": 153,
             "price": 88.3
+        },
+        {
+            "timestamp": 1798297642.3642912,
+            "score": 38.9,
+            "rank": 144,
+            "price": 87.4
         }
     ],
     "KRW-MVL": [
-        {
-            "timestamp": 1798188227.427774,
-            "score": 46.08,
-            "rank": 88,
-            "price": 0.988
-        },
         {
             "timestamp": 1798248904.0166008,
             "score": 45.41,
@@ -5099,26 +5159,26 @@
             "score": 45.09,
             "rank": 57,
             "price": 0.981
+        },
+        {
+            "timestamp": 1798297642.3639417,
+            "score": 53.12,
+            "rank": 25,
+            "price": 0.985
         }
     ],
     "KRW-QUID": [
-        {
-            "timestamp": 1798146454.4062111,
-            "score": 48.48,
-            "rank": 49,
-            "price": 50.3
-        },
-        {
-            "timestamp": 1798162594.6443086,
-            "score": 46.11,
-            "rank": 91,
-            "price": 51.9
-        },
         {
             "timestamp": 1798215613.1019926,
             "score": 43.34,
             "rank": 85,
             "price": 52.2
+        },
+        {
+            "timestamp": 1798297642.3639095,
+            "score": 54.89,
+            "rank": 16,
+            "price": 51.9
         }
     ],
     "KRW-AXS": [
@@ -5149,12 +5209,6 @@
     ],
     "KRW-XEC": [
         {
-            "timestamp": 1798188227.4276927,
-            "score": 49.39,
-            "rank": 59,
-            "price": 0.00626
-        },
-        {
             "timestamp": 1798215613.1018295,
             "score": 49.52,
             "rank": 29,
@@ -5165,15 +5219,15 @@
             "score": 49.34,
             "rank": 25,
             "price": 0.00623
+        },
+        {
+            "timestamp": 1798297642.364001,
+            "score": 49.38,
+            "rank": 43,
+            "price": 0.00622
         }
     ],
     "KRW-EUL": [
-        {
-            "timestamp": 1798188227.4278777,
-            "score": 39.11,
-            "rank": 128,
-            "price": 951.0
-        },
         {
             "timestamp": 1798215613.1021132,
             "score": 36.21,
@@ -5185,6 +5239,12 @@
             "score": 40.2,
             "rank": 116,
             "price": 951.0
+        },
+        {
+            "timestamp": 1798297642.364182,
+            "score": 43.63,
+            "rank": 106,
+            "price": 935.0
         }
     ],
     "KRW-SOMI": [
@@ -5237,6 +5297,12 @@
             "score": 33.3,
             "rank": 154,
             "price": 329.0
+        },
+        {
+            "timestamp": 1798297642.3644183,
+            "score": 32.99,
+            "rank": 190,
+            "price": 328.0
         }
     ],
     "KRW-ZAMA": [
@@ -5271,6 +5337,12 @@
             "score": 50.29,
             "rank": 21,
             "price": 112.0
+        },
+        {
+            "timestamp": 1798297642.3642378,
+            "score": 40.97,
+            "rank": 125,
+            "price": 111.0
         }
     ],
     "KRW-ONG": [
@@ -5285,15 +5357,15 @@
             "score": 42.36,
             "rank": 81,
             "price": 68.8
+        },
+        {
+            "timestamp": 1798297642.3642306,
+            "score": 41.31,
+            "rank": 122,
+            "price": 69.2
         }
     ],
     "KRW-ASTR": [
-        {
-            "timestamp": 1798188227.4279327,
-            "score": 34.4,
-            "rank": 147,
-            "price": 5.0
-        },
         {
             "timestamp": 1798234102.6492987,
             "score": 41.71,
@@ -5305,15 +5377,15 @@
             "score": 41.96,
             "rank": 86,
             "price": 5.02
+        },
+        {
+            "timestamp": 1798297642.364366,
+            "score": 35.95,
+            "rank": 170,
+            "price": 4.93
         }
     ],
     "KRW-TRAC": [
-        {
-            "timestamp": 1798188227.4276412,
-            "score": 52.38,
-            "rank": 42,
-            "price": 318.0
-        },
         {
             "timestamp": 1798215613.10203,
             "score": 42.09,
@@ -5337,20 +5409,26 @@
             "score": 47.52,
             "rank": 41,
             "price": 303.0
+        },
+        {
+            "timestamp": 1798297642.3640244,
+            "score": 48.53,
+            "rank": 51,
+            "price": 300.0
         }
     ],
     "KRW-BIRB": [
-        {
-            "timestamp": 1798188227.4279573,
-            "score": 27.72,
-            "rank": 155,
-            "price": 135.0
-        },
         {
             "timestamp": 1798234102.6494014,
             "score": 35.14,
             "rank": 160,
             "price": 143.0
+        },
+        {
+            "timestamp": 1798297642.3644261,
+            "score": 32.82,
+            "rank": 193,
+            "price": 134.0
         }
     ],
     "KRW-DOGE": [
@@ -5365,6 +5443,12 @@
             "score": 45.31,
             "rank": 54,
             "price": 66.7
+        },
+        {
+            "timestamp": 1798297642.3641593,
+            "score": 44.1,
+            "rank": 97,
+            "price": 66.6
         }
     ],
     "KRW-XTZ": [
@@ -5467,12 +5551,6 @@
     ],
     "KRW-KMNO": [
         {
-            "timestamp": 1798188227.4277709,
-            "score": 46.2,
-            "rank": 87,
-            "price": 22.6
-        },
-        {
             "timestamp": 1798215613.1020434,
             "score": 41.36,
             "rank": 111,
@@ -5495,15 +5573,15 @@
             "score": 39.75,
             "rank": 117,
             "price": 22.2
+        },
+        {
+            "timestamp": 1798297642.3642654,
+            "score": 39.99,
+            "rank": 135,
+            "price": 22.8
         }
     ],
     "KRW-MOVE": [
-        {
-            "timestamp": 1798188227.4276211,
-            "score": 53.13,
-            "rank": 36,
-            "price": 4.96
-        },
         {
             "timestamp": 1798215613.1018002,
             "score": 50.87,
@@ -5521,6 +5599,12 @@
             "score": 39.83,
             "rank": 115,
             "price": 7.0
+        },
+        {
+            "timestamp": 1798297642.3644395,
+            "score": 30.44,
+            "rank": 198,
+            "price": 6.76
         }
     ],
     "KRW-HYPER": [
@@ -5535,20 +5619,26 @@
             "score": 46.9,
             "rank": 44,
             "price": 43.0
+        },
+        {
+            "timestamp": 1798297642.3640475,
+            "score": 47.94,
+            "rank": 58,
+            "price": 43.4
         }
     ],
     "KRW-MMT": [
-        {
-            "timestamp": 1798162594.6444387,
-            "score": 37.26,
-            "rank": 158,
-            "price": 205.0
-        },
         {
             "timestamp": 1798215613.1018894,
             "score": 47.19,
             "rank": 44,
             "price": 210.0
+        },
+        {
+            "timestamp": 1798297642.3641877,
+            "score": 43.51,
+            "rank": 108,
+            "price": 196.0
         }
     ],
     "KRW-ZBT": [
@@ -5560,12 +5650,6 @@
         }
     ],
     "KRW-USDE": [
-        {
-            "timestamp": 1798188227.427788,
-            "score": 45.23,
-            "rank": 94,
-            "price": 1348.0
-        },
         {
             "timestamp": 1798215613.1018806,
             "score": 47.45,
@@ -5583,15 +5667,15 @@
             "score": 44.69,
             "rank": 61,
             "price": 1347.0
+        },
+        {
+            "timestamp": 1798297642.364148,
+            "score": 44.39,
+            "rank": 93,
+            "price": 1352.0
         }
     ],
     "KRW-SOON": [
-        {
-            "timestamp": 1798188227.4277802,
-            "score": 45.89,
-            "rank": 91,
-            "price": 258.0
-        },
         {
             "timestamp": 1798234102.6493125,
             "score": 40.69,
@@ -5609,6 +5693,12 @@
             "score": 29.73,
             "rank": 164,
             "price": 247.0
+        },
+        {
+            "timestamp": 1798297642.364431,
+            "score": 31.19,
+            "rank": 195,
+            "price": 245.0
         }
     ],
     "KRW-BEAM": [
@@ -5635,6 +5725,12 @@
             "score": 38.82,
             "rank": 126,
             "price": 4.43
+        },
+        {
+            "timestamp": 1798297642.3642247,
+            "score": 41.49,
+            "rank": 120,
+            "price": 4.64
         }
     ],
     "KRW-API3": [
@@ -5655,6 +5751,12 @@
             "score": 37.25,
             "rank": 137,
             "price": 198.0
+        },
+        {
+            "timestamp": 1798297642.3642817,
+            "score": 38.99,
+            "rank": 140,
+            "price": 200.0
         }
     ],
     "KRW-VTHO": [
@@ -5675,43 +5777,43 @@
             "score": 48.11,
             "rank": 39,
             "price": 0.529
+        },
+        {
+            "timestamp": 1798297642.3641794,
+            "score": 43.64,
+            "rank": 105,
+            "price": 0.532
         }
     ],
     "KRW-MNT": [
-        {
-            "timestamp": 1798188227.4275558,
-            "score": 57.25,
-            "rank": 14,
-            "price": 274.0
-        },
         {
             "timestamp": 1798215613.1017928,
             "score": 51.03,
             "rank": 13,
             "price": 270.0
+        },
+        {
+            "timestamp": 1798297642.364236,
+            "score": 41.24,
+            "rank": 124,
+            "price": 264.0
         }
     ],
     "KRW-ENA": [
-        {
-            "timestamp": 1798146454.406295,
-            "score": 44.85,
-            "rank": 81,
-            "price": 173.0
-        },
         {
             "timestamp": 1798215613.102072,
             "score": 39.57,
             "rank": 126,
             "price": 173.0
+        },
+        {
+            "timestamp": 1798297642.363921,
+            "score": 54.1,
+            "rank": 19,
+            "price": 175.0
         }
     ],
     "KRW-MOCA": [
-        {
-            "timestamp": 1798188227.4276524,
-            "score": 52.14,
-            "rank": 46,
-            "price": 6.27
-        },
         {
             "timestamp": 1798215613.1019824,
             "score": 44.07,
@@ -5735,6 +5837,12 @@
             "score": 47.74,
             "rank": 40,
             "price": 6.89
+        },
+        {
+            "timestamp": 1798297642.3641758,
+            "score": 43.68,
+            "rank": 104,
+            "price": 6.57
         }
     ],
     "KRW-VVV": [
@@ -5743,6 +5851,12 @@
             "score": 50.53,
             "rank": 31,
             "price": 44110.0
+        },
+        {
+            "timestamp": 1798297642.3638792,
+            "score": 57.02,
+            "rank": 7,
+            "price": 44830.0
         }
     ],
     "KRW-ZRO": [
@@ -5783,15 +5897,15 @@
             "score": 40.13,
             "rank": 119,
             "price": 461.0
+        },
+        {
+            "timestamp": 1798297642.3642788,
+            "score": 39.17,
+            "rank": 139,
+            "price": 456.0
         }
     ],
     "KRW-BIO": [
-        {
-            "timestamp": 1798188227.4276803,
-            "score": 50.25,
-            "rank": 55,
-            "price": 17.6
-        },
         {
             "timestamp": 1798215613.1019962,
             "score": 43.23,
@@ -5809,6 +5923,12 @@
             "score": 34.23,
             "rank": 151,
             "price": 17.3
+        },
+        {
+            "timestamp": 1798297642.3643723,
+            "score": 35.86,
+            "rank": 172,
+            "price": 17.0
         }
     ],
     "KRW-ICP": [
@@ -5823,6 +5943,12 @@
             "score": 43.97,
             "rank": 69,
             "price": 1925.0
+        },
+        {
+            "timestamp": 1798297642.364338,
+            "score": 37.05,
+            "rank": 160,
+            "price": 1913.0
         }
     ],
     "KRW-ORBS": [
@@ -5903,6 +6029,12 @@
             "score": 49.89,
             "rank": 23,
             "price": 1279.0
+        },
+        {
+            "timestamp": 1798297642.3639805,
+            "score": 50.27,
+            "rank": 36,
+            "price": 1285.0
         }
     ],
     "KRW-KAITO": [
@@ -5921,16 +6053,16 @@
     ],
     "KRW-USDS": [
         {
-            "timestamp": 1798188227.4277217,
-            "score": 48.12,
-            "rank": 69,
-            "price": 1347.0
-        },
-        {
             "timestamp": 1798248904.0166216,
             "score": 43.85,
             "rank": 87,
             "price": 1348.0
+        },
+        {
+            "timestamp": 1798297642.3639235,
+            "score": 54.02,
+            "rank": 20,
+            "price": 1351.0
         }
     ],
     "KRW-PENGU": [
@@ -5971,15 +6103,15 @@
             "score": 33.48,
             "rank": 161,
             "price": 26.3
+        },
+        {
+            "timestamp": 1798297642.3644211,
+            "score": 32.85,
+            "rank": 191,
+            "price": 26.7
         }
     ],
     "KRW-WAL": [
-        {
-            "timestamp": 1798188227.427798,
-            "score": 44.91,
-            "rank": 98,
-            "price": 26.6
-        },
         {
             "timestamp": 1798234102.6493924,
             "score": 35.63,
@@ -5991,6 +6123,12 @@
             "score": 33.85,
             "rank": 153,
             "price": 25.7
+        },
+        {
+            "timestamp": 1798297642.3641984,
+            "score": 42.83,
+            "rank": 112,
+            "price": 25.9
         }
     ],
     "KRW-SC": [
@@ -6025,6 +6163,12 @@
             "score": 37.35,
             "rank": 136,
             "price": 186.0
+        },
+        {
+            "timestamp": 1798297642.364294,
+            "score": 38.74,
+            "rank": 145,
+            "price": 193.0
         }
     ],
     "KRW-FOLD": [
@@ -6039,6 +6183,12 @@
             "score": 45.92,
             "rank": 49,
             "price": 33.0
+        },
+        {
+            "timestamp": 1798297642.3640885,
+            "score": 46.82,
+            "rank": 72,
+            "price": 32.6
         }
     ],
     "KRW-LIT": [
@@ -6125,6 +6275,12 @@
             "score": 49.29,
             "rank": 28,
             "price": 6.15
+        },
+        {
+            "timestamp": 1798297642.364387,
+            "score": 35.06,
+            "rank": 178,
+            "price": 5.92
         }
     ],
     "KRW-BFC": [
@@ -6149,22 +6305,16 @@
     ],
     "KRW-PYUSD": [
         {
-            "timestamp": 1798146454.4064066,
-            "score": 34.5,
-            "rank": 158,
-            "price": 1342.0
-        },
-        {
-            "timestamp": 1798162594.644461,
-            "score": 32.81,
-            "rank": 170,
-            "price": 1343.0
-        },
-        {
             "timestamp": 1798215613.1021628,
             "score": 27.09,
             "rank": 175,
             "price": 1348.0
+        },
+        {
+            "timestamp": 1798297642.3643317,
+            "score": 37.3,
+            "rank": 158,
+            "price": 1349.0
         }
     ],
     "KRW-JPYC": [
@@ -6199,6 +6349,12 @@
             "score": 44.3,
             "rank": 67,
             "price": 64.4
+        },
+        {
+            "timestamp": 1798297642.3644006,
+            "score": 34.4,
+            "rank": 183,
+            "price": 63.8
         }
     ],
     "KRW-POD": [
@@ -6229,12 +6385,6 @@
     ],
     "KRW-NMR": [
         {
-            "timestamp": 1798188227.4278545,
-            "score": 41.41,
-            "rank": 119,
-            "price": 11250.0
-        },
-        {
             "timestamp": 1798215613.1019661,
             "score": 44.41,
             "rank": 72,
@@ -6257,6 +6407,12 @@
             "score": 54.31,
             "rank": 7,
             "price": 11040.0
+        },
+        {
+            "timestamp": 1798297642.3638997,
+            "score": 55.13,
+            "rank": 13,
+            "price": 11190.0
         }
     ],
     "KRW-PONS": [
@@ -6285,6 +6441,12 @@
             "score": 46.18,
             "rank": 55,
             "price": 36.2
+        },
+        {
+            "timestamp": 1798297642.3639562,
+            "score": 52.92,
+            "rank": 28,
+            "price": 36.1
         }
     ],
     "KRW-RSR": [
@@ -6345,15 +6507,15 @@
             "score": 42.01,
             "rank": 84,
             "price": 20.9
+        },
+        {
+            "timestamp": 1798297642.3643634,
+            "score": 36.19,
+            "rank": 169,
+            "price": 21.0
         }
     ],
     "KRW-CT": [
-        {
-            "timestamp": 1798188227.427765,
-            "score": 46.53,
-            "rank": 84,
-            "price": 198.0
-        },
         {
             "timestamp": 1798215613.1019266,
             "score": 46.14,
@@ -6365,32 +6527,26 @@
             "score": 42.36,
             "rank": 94,
             "price": 202.0
+        },
+        {
+            "timestamp": 1798297642.3640783,
+            "score": 47.16,
+            "rank": 68,
+            "price": 210.0
         }
     ],
     "KRW-MPLX": [
-        {
-            "timestamp": 1798146454.4064214,
-            "score": 30.38,
-            "rank": 168,
-            "price": 53.4
-        },
-        {
-            "timestamp": 1798162594.6443782,
-            "score": 43.01,
-            "rank": 124,
-            "price": 54.6
-        },
-        {
-            "timestamp": 1798188227.4278605,
-            "score": 41.27,
-            "rank": 121,
-            "price": 54.7
-        },
         {
             "timestamp": 1798215613.102156,
             "score": 31.91,
             "rank": 171,
             "price": 53.6
+        },
+        {
+            "timestamp": 1798297642.3644335,
+            "score": 30.9,
+            "rank": 196,
+            "price": 54.3
         }
     ],
     "KRW-AXIS": [
@@ -6441,31 +6597,19 @@
     ],
     "KRW-NIL": [
         {
-            "timestamp": 1798146454.4061763,
-            "score": 52.26,
-            "rank": 32,
-            "price": 46.9
-        },
-        {
-            "timestamp": 1798162594.6442819,
-            "score": 47.51,
-            "rank": 81,
-            "price": 47.6
-        },
-        {
             "timestamp": 1798215613.1020474,
             "score": 41.14,
             "rank": 113,
             "price": 47.1
+        },
+        {
+            "timestamp": 1798297642.364382,
+            "score": 35.33,
+            "rank": 176,
+            "price": 47.0
         }
     ],
     "KRW-CARDS": [
-        {
-            "timestamp": 1798188227.427677,
-            "score": 50.52,
-            "rank": 54,
-            "price": 206.0
-        },
         {
             "timestamp": 1798234102.6491146,
             "score": 48.87,
@@ -6483,6 +6627,12 @@
             "score": 41.67,
             "rank": 93,
             "price": 202.0
+        },
+        {
+            "timestamp": 1798297642.364405,
+            "score": 33.63,
+            "rank": 185,
+            "price": 200.0
         }
     ],
     "KRW-HYPE": [
@@ -6503,15 +6653,15 @@
             "score": 48.29,
             "rank": 38,
             "price": 93400.0
+        },
+        {
+            "timestamp": 1798297642.3638933,
+            "score": 55.78,
+            "rank": 11,
+            "price": 94250.0
         }
     ],
     "KRW-SANC": [
-        {
-            "timestamp": 1798188227.427608,
-            "score": 53.93,
-            "rank": 31,
-            "price": 59.5
-        },
         {
             "timestamp": 1798234102.6491272,
             "score": 48.39,
@@ -6523,15 +6673,15 @@
             "score": 37.44,
             "rank": 142,
             "price": 59.4
+        },
+        {
+            "timestamp": 1798297642.3643587,
+            "score": 36.63,
+            "rank": 167,
+            "price": 58.5
         }
     ],
     "KRW-ON": [
-        {
-            "timestamp": 1798188227.4276738,
-            "score": 50.67,
-            "rank": 53,
-            "price": 97.0
-        },
         {
             "timestamp": 1798215613.1018212,
             "score": 49.82,
@@ -6543,6 +6693,12 @@
             "score": 44.02,
             "rank": 85,
             "price": 98.1
+        },
+        {
+            "timestamp": 1798297642.364395,
+            "score": 34.79,
+            "rank": 181,
+            "price": 96.0
         }
     ],
     "KRW-HAEDAL": [
@@ -6583,15 +6739,15 @@
             "score": 41.63,
             "rank": 94,
             "price": 0.497
+        },
+        {
+            "timestamp": 1798297642.364398,
+            "score": 34.45,
+            "rank": 182,
+            "price": 0.495
         }
     ],
     "KRW-RITUAL": [
-        {
-            "timestamp": 1798162594.6442618,
-            "score": 47.94,
-            "rank": 75,
-            "price": 43.6
-        },
         {
             "timestamp": 1798234102.6490262,
             "score": 57.04,
@@ -6603,6 +6759,12 @@
             "score": 45.98,
             "rank": 72,
             "price": 39.7
+        },
+        {
+            "timestamp": 1798297642.3640091,
+            "score": 48.95,
+            "rank": 46,
+            "price": 38.9
         }
     ],
     "KRW-STABLE": [
@@ -6643,6 +6805,12 @@
             "score": 43.09,
             "rank": 74,
             "price": 83.3
+        },
+        {
+            "timestamp": 1798297642.364254,
+            "score": 40.13,
+            "rank": 131,
+            "price": 81.7
         }
     ],
     "KRW-CLEAR": [
@@ -6677,6 +6845,12 @@
             "score": 39.78,
             "rank": 116,
             "price": 3.65
+        },
+        {
+            "timestamp": 1798297642.3642867,
+            "score": 38.94,
+            "rank": 142,
+            "price": 3.59
         }
     ],
     "KRW-BNB": [
@@ -6705,6 +6879,12 @@
             "score": 42.77,
             "rank": 88,
             "price": 0.385
+        },
+        {
+            "timestamp": 1798297642.3639739,
+            "score": 50.74,
+            "rank": 34,
+            "price": 0.396
         }
     ],
     "KRW-DIA": [
